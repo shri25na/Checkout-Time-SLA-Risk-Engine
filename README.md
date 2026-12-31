@@ -1,5 +1,7 @@
 # Olist Late Delivery Risk & SLA Prediction
 
+Live app: [Open the Streamlit app](https://checkout-time-sla-risk-engine-fdwekq38du6hzykjwgylfp.streamlit.app/)
+
 I built this project using the public [Olist Brazilian E-Commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (2016–2018) to predict at checkout time whether an order will arrive past its estimated delivery date, and to test whether a quantile regression model can suggest more reliable delivery windows.
 
 The project lives across PostgreSQL (for joining the 9 raw CSV tables cleanly), Python notebooks (for cleaning, EDA, modeling, and an error-audit upgrade), a small set of `pytest` checks, and a Streamlit app.
